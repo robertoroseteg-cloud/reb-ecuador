@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Elecciones seccionales en el «Nuevo Ecuador» de Daniel Noboa</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/elecciones-seccionales-en-el-nuevo-ecuador-de-daniel-noboa/</description>
+      <link>https://rebelion.org/elecciones-seccionales-en-el-nuevo-ecuador-de-daniel-noboa/</link>
+      <guid isPermaLink="false">08cdd6436988e5e7</guid>
+      <pubDate>Sat, 28 Nov 2026 19:47:10 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/08cdd6436988e5e7.mp3" length="9856944" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La guerra contra las drogas y la historia detrás de ella están fracasando en Ecuador</title>
       <description>Rebelión · Ecuador — https://rebelion.org/la-guerra-contra-las-drogas-y-la-historia-detras-de-ella-estan-fracasando-en-ecuador/</description>
       <link>https://rebelion.org/la-guerra-contra-las-drogas-y-la-historia-detras-de-ella-estan-fracasando-en-ecuador/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">800301aca7d22680</guid>
       <pubDate>Mon, 06 Jul 2026 19:10:15 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/800301aca7d22680.mp3" length="2493072" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Aspectos importantes para el estudio de las lenguas indígenas ecuatorianas</title>
-      <description>Ecuador – Rebelion — https://rebelion.org/aspectos-importantes-para-el-estudio-de-las-lenguas-indigenas-ecuatorianas/</description>
-      <link>https://rebelion.org/aspectos-importantes-para-el-estudio-de-las-lenguas-indigenas-ecuatorianas/</link>
-      <guid isPermaLink="false">03d5b55f673a36f0</guid>
-      <pubDate>Mon, 06 Jul 2026 19:09:42 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/03d5b55f673a36f0.mp3" length="20510928" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
