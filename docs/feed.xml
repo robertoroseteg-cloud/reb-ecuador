@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Quito resiste: cinco claves para entender el triunfo de Pabel Muñoz</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/quito-resiste-cinco-claves-para-entender-el-triunfo-de-pabel-munoz/</description>
+      <link>https://rebelion.org/quito-resiste-cinco-claves-para-entender-el-triunfo-de-pabel-munoz/</link>
+      <guid isPermaLink="false">faed1ee7ed1bc4d4</guid>
+      <pubDate>Wed, 02 Dec 2026 10:30:20 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/faed1ee7ed1bc4d4.mp3" length="3837600" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Ecuador bajo la lupa internacional</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/ecuador-bajo-la-lupa-internacional/</description>
+      <link>https://rebelion.org/ecuador-bajo-la-lupa-internacional/</link>
+      <guid isPermaLink="false">ac731b34c16200e2</guid>
+      <pubDate>Wed, 02 Dec 2026 10:29:19 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/ac731b34c16200e2.mp3" length="3400560" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Elecciones seccionales en el «Nuevo Ecuador» de Daniel Noboa</title>
       <description>Rebelión · Ecuador — https://rebelion.org/elecciones-seccionales-en-el-nuevo-ecuador-de-daniel-noboa/</description>
       <link>https://rebelion.org/elecciones-seccionales-en-el-nuevo-ecuador-de-daniel-noboa/</link>
@@ -310,22 +326,6 @@
       <guid isPermaLink="false">20362f54110c0966</guid>
       <pubDate>Mon, 13 Jul 2026 18:20:07 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/20362f54110c0966.mp3" length="2551536" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>¿Violencia hasta cuándo?</title>
-      <description>Ecuador – Rebelion — https://rebelion.org/violencia-hasta-cuando-2/</description>
-      <link>https://rebelion.org/violencia-hasta-cuando-2/</link>
-      <guid isPermaLink="false">ab1727eb47f05cd7</guid>
-      <pubDate>Tue, 07 Jul 2026 19:17:52 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/ab1727eb47f05cd7.mp3" length="992736" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>50 años con la Iglesia latinoamericana de los pobres</title>
-      <description>Ecuador – Rebelion — https://rebelion.org/50-anos-con-la-iglesia-latinoamericana-de-los-pobres/</description>
-      <link>https://rebelion.org/50-anos-con-la-iglesia-latinoamericana-de-los-pobres/</link>
-      <guid isPermaLink="false">800301aca7d22680</guid>
-      <pubDate>Mon, 06 Jul 2026 19:10:15 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/800301aca7d22680.mp3" length="2493072" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
