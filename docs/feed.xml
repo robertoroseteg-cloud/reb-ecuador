@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Razones y reflexiones sobre la dura derrota de Noboa</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/razones-y-reflexiones-sobre-la-dura-derrota-de-noboa/</description>
+      <link>https://rebelion.org/razones-y-reflexiones-sobre-la-dura-derrota-de-noboa/</link>
+      <guid isPermaLink="false">3d3079924f2d5444</guid>
+      <pubDate>Fri, 04 Dec 2026 20:34:38 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/3d3079924f2d5444.mp3" length="1659888" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>El autoritarismo incompetente de Daniel Noboa</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/el-autoritarismo-incompetente-de-daniel-noboa/</description>
+      <link>https://rebelion.org/el-autoritarismo-incompetente-de-daniel-noboa/</link>
+      <guid isPermaLink="false">cc3ec141a0603f1d</guid>
+      <pubDate>Fri, 04 Dec 2026 20:33:57 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/cc3ec141a0603f1d.mp3" length="4274784" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>¿Cómo fue que la lombriz perdió los huesos?</title>
       <description>Rebelión · Ecuador — https://rebelion.org/902249-2/</description>
       <link>https://rebelion.org/902249-2/</link>
@@ -310,22 +326,6 @@
       <guid isPermaLink="false">f372498801019b94</guid>
       <pubDate>Tue, 21 Jul 2026 17:00:38 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/f372498801019b94.mp3" length="1081296" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>En defensa de la Universidad Amawtay Wasi</title>
-      <description>Ecuador – Rebelion — https://rebelion.org/en-defensa-de-la-universidad-amawtay-wasi/</description>
-      <link>https://rebelion.org/en-defensa-de-la-universidad-amawtay-wasi/</link>
-      <guid isPermaLink="false">10f3a141924e2553</guid>
-      <pubDate>Sat, 18 Jul 2026 15:32:57 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/10f3a141924e2553.mp3" length="957168" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Thriller futbolero</title>
-      <description>Ecuador – Rebelion — https://rebelion.org/thriller-futbolero/</description>
-      <link>https://rebelion.org/thriller-futbolero/</link>
-      <guid isPermaLink="false">f561893de3198790</guid>
-      <pubDate>Fri, 17 Jul 2026 16:38:27 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/f561893de3198790.mp3" length="3274992" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
