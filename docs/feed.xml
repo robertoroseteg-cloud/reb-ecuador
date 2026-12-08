@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>«La lucha de nacionalidades indígenas por derechos históricos abarca a campesinos, obreros, profesionales, intelectuales»</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/902666-2/</description>
+      <link>https://rebelion.org/902666-2/</link>
+      <guid isPermaLink="false">201bea223ce95c18</guid>
+      <pubDate>Tue, 08 Dec 2026 23:21:39 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/201bea223ce95c18.mp3" length="1689120" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>¿Vamos a hacer respetar nuestros derechos?</title>
       <description>Rebelión · Ecuador — https://rebelion.org/vamos-a-hacer-respetar-nuestros-derechos/</description>
       <link>https://rebelion.org/vamos-a-hacer-respetar-nuestros-derechos/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">1bcf32fcd7028824</guid>
       <pubDate>Sun, 02 Aug 2026 13:38:25 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/1bcf32fcd7028824.mp3" length="2418048" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Si esto no es una dictadura, ¿qué es?</title>
-      <description>Ecuador – Rebelion — https://rebelion.org/si-esto-no-es-una-dictadura-que-es/</description>
-      <link>https://rebelion.org/si-esto-no-es-una-dictadura-que-es/</link>
-      <guid isPermaLink="false">a3b003a3ef0f9c52</guid>
-      <pubDate>Thu, 30 Jul 2026 14:12:53 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/a3b003a3ef0f9c52.mp3" length="1020528" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
