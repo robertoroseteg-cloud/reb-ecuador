@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Un aniversario luctuoso en México, ¿servirá en Ecuador?</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/un-aniversario-luctuoso-en-mexico-servira-en-ecuador/</description>
+      <link>https://rebelion.org/un-aniversario-luctuoso-en-mexico-servira-en-ecuador/</link>
+      <guid isPermaLink="false">616f443fb4fbc441</guid>
+      <pubDate>Sat, 12 Dec 2026 05:32:31 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/616f443fb4fbc441.mp3" length="1856448" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Cantamos chigualos para que la memoria no muera</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/cantamos-chigualos-para-que-la-memoria-no-muera/</description>
+      <link>https://rebelion.org/cantamos-chigualos-para-que-la-memoria-no-muera/</link>
+      <guid isPermaLink="false">ecb6e62745767602</guid>
+      <pubDate>Sat, 12 Dec 2026 05:32:14 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/ecb6e62745767602.mp3" length="1722384" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Empresa familiar del presidente Noboa es una de las seis involucradas en red de narcotráfico</title>
       <description>Rebelión · Ecuador — https://rebelion.org/empresa-familiar-del-presidente-noboa-es-una-de-las-seis-involucradas-en-red-de-narcotrafico/</description>
       <link>https://rebelion.org/empresa-familiar-del-presidente-noboa-es-una-de-las-seis-involucradas-en-red-de-narcotrafico/</link>
@@ -310,22 +326,6 @@
       <guid isPermaLink="false">6f6e71fc01376125</guid>
       <pubDate>Sat, 08 Aug 2026 12:57:30 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/6f6e71fc01376125.mp3" length="5920848" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Gravísima denuncia del juez Byron Uzcátegui por el caso Goleada</title>
-      <description>Ecuador – Rebelion — https://rebelion.org/gravisima-denuncia-del-juez-byron-uzcategui-por-el-caso-goleada/</description>
-      <link>https://rebelion.org/gravisima-denuncia-del-juez-byron-uzcategui-por-el-caso-goleada/</link>
-      <guid isPermaLink="false">eec8185ae0eff5ad</guid>
-      <pubDate>Sat, 08 Aug 2026 12:56:53 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/eec8185ae0eff5ad.mp3" length="1357920" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Femicidio político de Monika Silvia Koniuszek, defensora de Derechos Humanos</title>
-      <description>Ecuador – Rebelion — https://rebelion.org/femicidio-politico-de-monika-silvia-koniuszek-defensora-de-derechos-humanos/</description>
-      <link>https://rebelion.org/femicidio-politico-de-monika-silvia-koniuszek-defensora-de-derechos-humanos/</link>
-      <guid isPermaLink="false">e48a2b199db10a89</guid>
-      <pubDate>Tue, 04 Aug 2026 14:27:19 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/e48a2b199db10a89.mp3" length="6605136" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
