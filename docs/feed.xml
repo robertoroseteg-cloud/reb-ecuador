@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Daniel Noboa y el desgaste anticorreísta: ¿punto de inflexión o no retorno?</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/daniel-noboa-y-el-desgaste-anticorreista-punto-de-inflexion-o-no-retorno/</description>
+      <link>https://rebelion.org/daniel-noboa-y-el-desgaste-anticorreista-punto-de-inflexion-o-no-retorno/</link>
+      <guid isPermaLink="false">e2133c9942a05208</guid>
+      <pubDate>Sun, 13 Dec 2026 04:06:58 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/e2133c9942a05208.mp3" length="1978848" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Un aniversario luctuoso en México, ¿servirá en Ecuador?</title>
       <description>Rebelión · Ecuador — https://rebelion.org/un-aniversario-luctuoso-en-mexico-servira-en-ecuador/</description>
       <link>https://rebelion.org/un-aniversario-luctuoso-en-mexico-servira-en-ecuador/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">f4e8dd8c110c68f2</guid>
       <pubDate>Mon, 10 Aug 2026 13:18:51 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/f4e8dd8c110c68f2.mp3" length="7078320" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Persecución y «lawfare»: el caso de Aquiles Álvarez, alcalde de Guayaquil</title>
-      <description>Ecuador – Rebelion — https://rebelion.org/persecucion-y-lawfare-el-caso-del-alcalde-de-guayaquil/</description>
-      <link>https://rebelion.org/persecucion-y-lawfare-el-caso-del-alcalde-de-guayaquil/</link>
-      <guid isPermaLink="false">6f6e71fc01376125</guid>
-      <pubDate>Sat, 08 Aug 2026 12:57:30 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/6f6e71fc01376125.mp3" length="5920848" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
