@@ -1,5 +1,14 @@
 [
   {
+    "id": "7adcf3dacb4a35ac",
+    "titulo": "Los tres reyes magos y el nacimiento del nuevo ser humano en la mitad del mundo",
+    "fuente": "Rebelión · Ecuador",
+    "enlace": "https://rebelion.org/los-tres-reyes-magos-y-el-nacimiento-del-nuevo-hombre-en-la-mitad-del-mundo/",
+    "archivo": "7adcf3dacb4a35ac.mp3",
+    "bytes": 2577744,
+    "timestamp": 1797529743
+  },
+  {
     "id": "6ed746a927d3bf96",
     "titulo": "«El hecho de fondo es que Ecuador vive bajo una dictadura sanguinaria, criminal, que ha desaparecido niños»",
     "fuente": "Rebelión · Ecuador",
@@ -349,14 +358,5 @@
     "archivo": "50065d096f84fbd1.mp3",
     "bytes": 3017088,
     "timestamp": 1786627289
-  },
-  {
-    "id": "19c505a64f751e2c",
-    "titulo": "Miedos, violencias, militarización y neoliberalismo bajo Daniel Noboa",
-    "fuente": "Ecuador – Rebelion",
-    "enlace": "https://rebelion.org/miedos-violencias-militarizacion-y-neoliberalismo-bajo-daniel-noboa/",
-    "archivo": "19c505a64f751e2c.mp3",
-    "bytes": 13598784,
-    "timestamp": 1786454232
   }
 ]
