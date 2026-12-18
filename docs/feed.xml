@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Renovada codicia minera en Ecuador</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/renovada-codicia-minera-en-ecuador/</description>
+      <link>https://rebelion.org/renovada-codicia-minera-en-ecuador/</link>
+      <guid isPermaLink="false">d6ebe23218655560</guid>
+      <pubDate>Fri, 18 Dec 2026 17:33:28 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/d6ebe23218655560.mp3" length="5061888" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Los tres reyes magos y el nacimiento del nuevo ser humano en la mitad del mundo</title>
       <description>Rebelión · Ecuador — https://rebelion.org/los-tres-reyes-magos-y-el-nacimiento-del-nuevo-hombre-en-la-mitad-del-mundo/</description>
       <link>https://rebelion.org/los-tres-reyes-magos-y-el-nacimiento-del-nuevo-hombre-en-la-mitad-del-mundo/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">662ed8bda7adb948</guid>
       <pubDate>Fri, 14 Aug 2026 13:16:49 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/662ed8bda7adb948.mp3" length="5677200" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Primer grito de independencia del Ecuador</title>
-      <description>Ecuador – Rebelion — https://rebelion.org/primer-grito-de-independencia-del-ecuador/</description>
-      <link>https://rebelion.org/primer-grito-de-independencia-del-ecuador/</link>
-      <guid isPermaLink="false">50065d096f84fbd1</guid>
-      <pubDate>Thu, 13 Aug 2026 13:21:29 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/50065d096f84fbd1.mp3" length="3017088" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
