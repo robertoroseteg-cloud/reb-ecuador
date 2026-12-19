@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Informe expone la crisis de derechos humanos en Ecuador</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/informe-expone-la-crisis-de-derechos-humanos-en-ecuador/</description>
+      <link>https://rebelion.org/informe-expone-la-crisis-de-derechos-humanos-en-ecuador/</link>
+      <guid isPermaLink="false">0e28b07c96e31028</guid>
+      <pubDate>Sat, 19 Dec 2026 16:47:53 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/0e28b07c96e31028.mp3" length="4076928" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Renovada codicia minera en Ecuador</title>
       <description>Rebelión · Ecuador — https://rebelion.org/renovada-codicia-minera-en-ecuador/</description>
       <link>https://rebelion.org/renovada-codicia-minera-en-ecuador/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">1c1928ff65186c60</guid>
       <pubDate>Tue, 18 Aug 2026 12:55:05 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/1c1928ff65186c60.mp3" length="2163168" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La ignorancia y la audacia caminan juntas, ¡apoyando a la minería!</title>
-      <description>Ecuador – Rebelion — https://rebelion.org/la-ignorancia-y-la-audacia-caminan-juntas-apoyando-a-la-mineria/</description>
-      <link>https://rebelion.org/la-ignorancia-y-la-audacia-caminan-juntas-apoyando-a-la-mineria/</link>
-      <guid isPermaLink="false">662ed8bda7adb948</guid>
-      <pubDate>Fri, 14 Aug 2026 13:16:49 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/662ed8bda7adb948.mp3" length="5677200" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
