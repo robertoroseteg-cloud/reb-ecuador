@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>El fenómeno de El Niño no era ninguna sorpresa</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/el-fenomeno-de-el-nino-no-era-ninguna-sorpresa/</description>
+      <link>https://rebelion.org/el-fenomeno-de-el-nino-no-era-ninguna-sorpresa/</link>
+      <guid isPermaLink="false">5cb64c53f1d27e1f</guid>
+      <pubDate>Mon, 28 Dec 2026 22:12:05 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/5cb64c53f1d27e1f.mp3" length="2091024" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El caso de los 4 niños de Las Malvinas (Guayaquil) desde una perspectiva militar</title>
       <description>Rebelión · Ecuador — https://rebelion.org/el-caso-de-los-4-de-las-malvinas-desde-una-perspectiva-militar/</description>
       <link>https://rebelion.org/el-caso-de-los-4-de-las-malvinas-desde-una-perspectiva-militar/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">5dbbfde9f70e6408</guid>
       <pubDate>Wed, 26 Aug 2026 13:01:18 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/5dbbfde9f70e6408.mp3" length="4998528" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Monseñor Proaño, 38 años después</title>
-      <description>Ecuador – Rebelion — https://rebelion.org/monsenor-proano-38-anos-despues/</description>
-      <link>https://rebelion.org/monsenor-proano-38-anos-despues/</link>
-      <guid isPermaLink="false">877260671834ba76</guid>
-      <pubDate>Mon, 24 Aug 2026 12:58:28 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/877260671834ba76.mp3" length="2258064" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
