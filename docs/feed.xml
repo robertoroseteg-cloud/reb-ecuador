@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Tortura, enfermedad y muerte en el sistema penitenciario ecuatoriano</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/tortura-enfermedad-y-muerte-en-el-sistema-penitenciario-ecuatoriano/</description>
+      <link>https://rebelion.org/tortura-enfermedad-y-muerte-en-el-sistema-penitenciario-ecuatoriano/</link>
+      <guid isPermaLink="false">6d3e74c22c88d1db</guid>
+      <pubDate>Thu, 31 Dec 2026 19:41:30 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/6d3e74c22c88d1db.mp3" length="1111392" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>El contenedor víctima</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/el-contenedor-victima/</description>
+      <link>https://rebelion.org/el-contenedor-victima/</link>
+      <guid isPermaLink="false">33626a1c29a6adf8</guid>
+      <pubDate>Thu, 31 Dec 2026 19:41:10 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/33626a1c29a6adf8.mp3" length="2193696" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El fenómeno de El Niño no era ninguna sorpresa</title>
       <description>Rebelión · Ecuador — https://rebelion.org/el-fenomeno-de-el-nino-no-era-ninguna-sorpresa/</description>
       <link>https://rebelion.org/el-fenomeno-de-el-nino-no-era-ninguna-sorpresa/</link>
@@ -310,22 +326,6 @@
       <guid isPermaLink="false">c1d45d9fc02a796f</guid>
       <pubDate>Sat, 24 Oct 2026 15:45:25 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/c1d45d9fc02a796f.mp3" length="131472" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Recuerdo de un hecho histórico: Ecuador reconoció al Estado palestino en 2010</title>
-      <description>Ecuador – Rebelion — https://rebelion.org/recuerdo-de-un-hecho-historico-ecuador-reconocio-al-estado-palestino-en-2010/</description>
-      <link>https://rebelion.org/recuerdo-de-un-hecho-historico-ecuador-reconocio-al-estado-palestino-en-2010/</link>
-      <guid isPermaLink="false">60c9afef95abf0d1</guid>
-      <pubDate>Thu, 27 Aug 2026 22:03:11 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/60c9afef95abf0d1.mp3" length="2005200" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Enfrentar una ecuación perversa</title>
-      <description>Ecuador – Rebelion — https://rebelion.org/enfrentar-una-ecuacion-perversa/</description>
-      <link>https://rebelion.org/enfrentar-una-ecuacion-perversa/</link>
-      <guid isPermaLink="false">5dbbfde9f70e6408</guid>
-      <pubDate>Wed, 26 Aug 2026 13:01:18 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-ecuador/episodios/5dbbfde9f70e6408.mp3" length="4998528" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
